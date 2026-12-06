@@ -1,10 +1,7 @@
 User-agent: *
 Allow: /
-
-# LLM and AI Agent Discovery
-Allow: /index.md
+Allow: /AGENTS.md
 Allow: /llms.txt
-Allow: /foxnet.md
+Disallow: /somatic/
 
-# Official Sitemap
 Sitemap: https://foxnet.live/sitemap.xml

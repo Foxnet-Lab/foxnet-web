@@ -6,7 +6,7 @@
 * **X-NIX Operating System**: [https://xnix.foxnet.live](https://xnix.foxnet.live)
 * **Web Installer (WebUSB)**: [https://flash.foxnet.live](https://flash.foxnet.live)
 * **OTA Releases**: [https://ota.foxnet.live](https://ota.foxnet.live)
-* **GitHub Organization**: [https://github.com/XNet-NGO](https://github.com/XNet-NGO)
+* **GitHub Organization**: [https://github.com/Foxnet-Lab](https://github.com/Foxnet-Lab)
 * **Official Contact**: admin@foxnet.live
 
 ---
